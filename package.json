@@ -1,0 +1,11 @@
+{
+  "name": "voice-join-selfbot",
+  "version": "1.0.0",
+  "main": "voiceJoin.js",
+  "scripts": {
+    "start": "node voiceJoin.js"
+  },
+  "dependencies": {
+    "discord.js-selfbot-v13": "^3.6.3"
+  }
+}
